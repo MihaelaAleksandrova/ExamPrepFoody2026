@@ -11,18 +11,18 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Install .NET SDK
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v5
         with:
           dotnet-version: 10.0.x
 
       - name: Restore packages
-        run: dotnet restore IdeaCenterExamPrep2026.slnx
+        run: dotnet restore Foody_ExamPrep2026.slnx
 
       - name: Build solution
-        run: dotnet build IdeaCenterExamPrep2026.slnx --no-restore
+        run: dotnet build Foody_ExamPrep2026.slnx --no-restore
 
       - name: Run tests
-        run: dotnet test IdeaCenterExamPrep2026.slnx --no-build --verbosity normal
+        run: dotnet test Foody_ExamPrep2026.slnx --no-build --verbosity normal
